@@ -36,3 +36,15 @@ output "app_subnet_id" {
   description = "ID of the Application subnet"
   value       = azurerm_subnet.app_subnet.id
 }
+
+# NSG Outputs
+
+output "web_nsg_id" {
+  description = "ID of the Web Network Security Group"
+  value       = azurerm_network_security_group.web_nsg.id
+}
+
+output "app_nsg_id" {
+  description = "ID of the Application Network Security Group"
+  value       = azurerm_network_security_group.app_nsg.id
+}
